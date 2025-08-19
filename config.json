@@ -1,0 +1,78 @@
+{
+  "display": {
+    "screen_width": 1280,
+    "screen_height": 720,
+    "title": "Snake Game",
+    "fps_cap": 60
+  },
+  "gameplay": {
+    "initial_snake_speed": 12,
+    "snake_block_size": 10,
+    "foods_per_level": 5,
+    "speed_increment": 2,
+    "obstacle_base_count": 4,
+    "obstacle_width_blocks": 6,
+    "obstacle_height_blocks": 3,
+    "enable_screen_wrapping": true,
+    "enable_collision_with_self": true
+  },
+  "colors": {
+    "levels": [
+      {
+        "background": [144, 238, 144],
+        "snake": [255, 0, 0],
+        "obstacle": [255, 255, 255],
+        "ui": [0, 0, 0],
+        "food": [0, 0, 0]
+      },
+      {
+        "background": [173, 216, 230],
+        "snake": [255, 165, 0],
+        "obstacle": [0, 0, 0],
+        "ui": [0, 0, 0],
+        "food": [0, 0, 0]
+      },
+      {
+        "background": [255, 182, 193],
+        "snake": [0, 128, 0],
+        "obstacle": [255, 255, 0],
+        "ui": [0, 0, 0],
+        "food": [0, 0, 0]
+      },
+      {
+        "background": [240, 230, 140],
+        "snake": [75, 0, 130],
+        "obstacle": [255, 20, 147],
+        "ui": [0, 0, 0],
+        "food": [0, 0, 0]
+      },
+      {
+        "background": [255, 250, 205],
+        "snake": [0, 0, 128],
+        "obstacle": [139, 0, 0],
+        "ui": [0, 0, 0],
+        "food": [0, 0, 0]
+      }
+    ]
+  },
+  "audio": {
+    "enabled": true,
+    "volume": 0.7,
+    "sound_files": {
+      "eat": "eat.wav",
+      "game_over": "game_over.mp3"
+    }
+  },
+  "ui": {
+    "font_size": 35,
+    "title_font_size": 100,
+    "menu_font_size": 50,
+    "show_grid": true,
+    "show_fps": false
+  },
+  "files": {
+    "high_score_file": "high_score.txt",
+    "log_file": "snake_game.log",
+    "settings_file": "user_settings.json"
+  }
+}
